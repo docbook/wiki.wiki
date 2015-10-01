@@ -1,0 +1,2 @@
+The NewPageTest. It works !
+
