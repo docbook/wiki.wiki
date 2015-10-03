@@ -1,4 +1,4 @@
-[PeterDesjardins](PeterDesjardins)
+PeterDesjardins
 
 Peter Desjardins
 

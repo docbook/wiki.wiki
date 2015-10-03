@@ -1,4 +1,4 @@
-You can use DocBookPublishingTools to generate a variety of output [formats](formats) from your [DocBook](DocBook) source documents, including:
+You can use DocBookPublishingTools to generate a variety of output formats from your [DocBook](DocBook) source documents, including:
 
 * HTML, monolithic and chunked
 * PDF

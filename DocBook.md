@@ -1,19 +1,19 @@
-[DocBook](DocBook) is an XML/SGML vocabulary particularly well suited
+DocBook is an XML/SGML vocabulary particularly well suited
 to books and papers about computer hardware and software (though it is
 by no means limited to these applications).
 
 The [DocBookTechnicalCommittee](DocBookTechnicalCommittee) maintains
-the [DocBook](DocBook) schema.
+the DocBook schema.
 
-[DocBook](DocBook) is officially available as a Document Type
+DocBook is officially available as a Document Type
 Definition (DTD) for both XML and SGML. It is unofficially available
 in other forms as well.
 
-You can download both the latest [DocBook](DocBook) XML DTD and
-[DocBook](DocBook) SGML DTD from the official [DocBook](DocBook) site
+You can download both the latest DocBook XML DTD and
+DocBook SGML DTD from the official DocBook site
 at OASIS.
 
-[DocBook](DocBook) enables you to author and store document content in
+DocBook enables you to author and store document content in
 a presentation-neutral form that captures the logical structure of the
 content. Using free tools along with the
 [DocBookStylesheets](DocBookStylesheets) from the

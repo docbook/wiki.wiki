@@ -1,6 +1,6 @@
 Norman Walsh is the chair of the DocBookTechnicalCommittee, maintainer of the http://docbook.org/ website, original author of a bunch of stylesheets, and co-author of DocBookTheDefinitiveGuide.
 
-He can be reached at [nwalsh.com](mailto:ndw@nwalsh.com) (and, honestly, a whole bunch of other places, but that's not important). He also has an [Advogato page](Advogato:person/ndw) that he pretends he'll have time to update.
+He can be reached at [nwalsh.com](mailto:ndw@nwalsh.com) (and, honestly, a whole bunch of other places, but that's not important). He also has an Advogato page that he pretends he'll have time to update.
 
 That's enough for now.
 
@@ -25,6 +25,6 @@ Norman, diffs don't work at all, which can be either caused by "diff" not being 
 
 ----
 
-Thanks, JürgenHermann. I pointed to the diff program explicitly in the wiki's moin_config.py and now it seems to be working. -- [NormanWalsh](NormanWalsh)
+Thanks, JürgenHermann. I pointed to the diff program explicitly in the wiki's moin_config.py and now it seems to be working. -- NormanWalsh
 
 

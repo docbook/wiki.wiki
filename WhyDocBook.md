@@ -1,6 +1,6 @@
 Although [DocBook](DocBook) has become a widely used standard (maybe even ''the'' de facto standard for marking up technical documentation), there are other systems and markup vocabularies that provide capabilities similar to what [DocBook](DocBook) provides. But there are some special characteristics of [DocBook](DocBook) that have helped to earn it an especially large and loyal user base:
 [different types of content](WhatIsDocBookUsedFor)
-[free tools](DocBookPublishingTools)
+free tools
 * thoroughly documented (in [DocBookTheDefinitiveGuide](DocBookTheDefinitiveGuide) and in DocBookTutorials in several languages)
 
 

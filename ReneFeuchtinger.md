@@ -9,5 +9,5 @@ I also use Docbook in several documentation projects. So after a few years of ex
 I also try to run some XML-projects which optimize the processes in the typical documentation environment using Open Source SW components. E.g. a XML database which produces all necessary formulars for the administration of print and online publications.
 The documentation of these projects are also written in DocBook.
 
-[ReneFeuchtinger](ReneFeuchtinger) works as a manager of technical documentation in an imaging company in Munich
+ReneFeuchtinger works as a manager of technical documentation in an imaging company in Munich
 

@@ -123,19 +123,19 @@ xmlns:xlink="http://www.w3.org/1999/xlink"
 xmlns:xi="http://www.w3.org/2001/XInclude"
 xmlns:src="http://nwalsh.com/xmlns/litprog/fragment"
 xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-version="5.0" xml:id="[NAME](NAME)">
+version="5.0" xml:id="NAME">
 <refmeta>
-<refentrytitle>[NAME](NAME)</refentrytitle>
+<refentrytitle>NAME</refentrytitle>
 <refmiscinfo class="other" otherclass="datatype"/>
 </refmeta>
 <refnamediv>
-<refname>[NAME](NAME)</refname>
+<refname>NAME</refname>
 <refpurpose/>
 </refnamediv>
 
 <refsynopsisdiv>
-<src:fragment xml:id="[NAME](NAME).frag">
-<xsl:param name="[NAME](NAME)" select=""/>
+<src:fragment xml:id="NAME.frag">
+<xsl:param name="NAME" select=""/>
 </src:fragment>
 </refsynopsisdiv>
 

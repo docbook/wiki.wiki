@@ -1,6 +1,6 @@
 This is a "working page" for the [DocBook](DocBook) [SubCommittee](SubCommittee) for Publishers.
 
-This table reflects the minimal set of elements that we recommend for Core [DocBook](DocBook) and the modules they are contained within. [Table 2](#table2) contains any elements that have been recommended for separate domain-specific modules.
+This table reflects the minimal set of elements that we recommend for Core [DocBook](DocBook) and the modules they are contained within. Table 2 contains any elements that have been recommended for separate domain-specific modules.
 ||'''Element Name''' ||'''Definition''' ||'''Group''' ||'''Module''' ||'''Description''' ||
 ||abbrev ||db.abbrev ||db.publishing.inlines ||pool.rnc ||An abbreviation, especially one followed by a period ||
 ||abstract ||db.abstract ||db.info.elements ||pool.rnc ||A summary ||

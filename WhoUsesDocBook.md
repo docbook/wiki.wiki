@@ -1,14 +1,10 @@
-If you're involved in a project, organization, or company that's using [DocBook](DocBook) (or even just using [DocBook](DocBook) on your own), please provide some brief details here.
+If you're involved in a project, organization, or company that's using
+[DocBook](DocBook) (or even just using [DocBook](DocBook) on your
+own), please provide some brief details here.
 
-## Contents of this page get encoded in Latin-1, so you won't be able to post
-## text in double-byte character sets and such. But you can of course, post
-## a link to a page with a longer description in whatever character set you need.
-## if you add an item to the end of the first list, please move the [BR](BR)[BR](BR) to the end of the
-## line(s) you add (btw, the reason there's not just a single [BR](BR) on a line by itself at the end
-## of the list is that it makes the space between the list too big when it's rendered)
 ### Groups ###
-Projects, organizations, and companies that are using DocBook.
 
+Projects, organizations, and companies that are using DocBook.
 
 * The [Onspeed Mobile](http://www.onspeedmobile.com/en_gb/home/) web site is generated from [DocBook](DocBook) Website source.
 * [inxire](http://www.inxire.com) uses [DocBook](DocBook) as the internal document format for their [inxire iO](http://www.inxire.com/io30_public/browse/Webseiten/Produkte/inxire%20iO) enterprise content-management system.
@@ -76,14 +72,7 @@ Projects, organizations, and companies that are using DocBook.
 * [XML Press](http://xmlpress.net) uses [DocBook](DocBook) for most of its publications.
 * [Producing Open Source Software](http://producingoss.com) - a how-to book by Karl Fogel and it's translations (in progress)
 
-
-
-
-## (en-US)if you add an item to the end of the list above, please move the [BR](BR) to the end of the
-## line(s) you add (btw, the reason there's not just a single [BR](BR) on a line by itself at the end
-## of the list is that it makes the space between the list too big when it's rendered)
-### Individuals ###
-Individuals who are using DocBook.
+### Individuals who are using DocBook. ###
 
 * [MeganGolding](MeganGolding) uses [DocBook](DocBook) at [securenetworks.net](http://www.secureworks.net) to write user docs in PDF and HTML output [formats](formats) and internal docs in primarily HTML output format.
 * [NormanWalsh](NormanWalsh) uses [DocBook](DocBook) for just about everything. :)

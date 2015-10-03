@@ -7,7 +7,7 @@
 * whitepaper.dtd -- This defines the doctype for whitepapers. It includes metadata.mod and docbook-common.mod, and defines the elements and entities that are unique to whitepapers.
 * techreport.dtd -- This defines the doctype for technical reports. It includes metadata.mod and docbook-common.mod, and defines the elements and entities that are unique to techreports.
 * docbook.dtd -- This DTD includes all docbook document types. Its use is deprecated, but is included for backwards compatibility.
-## What might [ModularDocbook](ModularDocbook) documents look like? ##
+## What might ModularDocbook documents look like? ##
 ### A Journal Article: ###
 <!DOCTYPE document
 

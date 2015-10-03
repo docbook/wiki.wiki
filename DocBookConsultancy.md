@@ -27,5 +27,5 @@ See our website at http://www.neodoc.biz and leave us a message through our [Con
 Bob Stayton has been providing [DocBook](DocBook) and other XSL consulting services to clients around the world since 2003. The Sagehill website provides further information: [http://www.sagehill.net](http://www.sagehill.net).
 
 ------
-If you wish to be listed on this page, feel free to [RegisterFirst](RegisterFirst) and then add yourself here.
+If you wish to be listed on this page, feel free to RegisterFirst and then add yourself here.
 

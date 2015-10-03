@@ -1,4 +1,4 @@
-# [WeakishJiang](WeakishJiang) #
+# WeakishJiang #
 
 A [DocBook](DocBook) nwebie.
 

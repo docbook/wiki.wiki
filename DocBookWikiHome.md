@@ -1,3 +1,3 @@
-Describe [DocBookWikiHome](DocBookWikiHome) here.
+Describe DocBookWikiHome here.
 Some text
 

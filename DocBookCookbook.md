@@ -3,5 +3,5 @@ This section contains example components of [DocBook](DocBook) publishing tool c
 # XSL Customizations #
 [HTML Table Accessibility](HtmlTableAccessibility)
 
-[Using xi:include](UsingXiInclude)
+Using xi:include
 
