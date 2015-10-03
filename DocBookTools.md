@@ -8,11 +8,11 @@ Information on XSLT and DSSSL tools and other publishing tools for transforming 
 
 ## Convenience tools ##
 
-{See also [ConvenienceTools](ConvenienceTools.md)}
+{See also [ConvenienceTools](ConvenienceTools)}
 
 ## Tools for "up conversion" of non-XML [formats](formats) to [DocBook](DocBook) (N-converters) ##
 
-{See also [ConvertOtherFormatsToDocBook](ConvertOtherFormatsToDocBook.md)}
+{See also [ConvertOtherFormatsToDocBook](ConvertOtherFormatsToDocBook)}
 
 ## Content and document management systems ##
 
@@ -31,5 +31,5 @@ Information about Content and document management tools is maintained on the [Co
 
 ## Packages ##
 
-{See also [DocBookPackages](DocBookPackages.md)}
+{See also [DocBookPackages](DocBookPackages)}
 

@@ -1,6 +1,6 @@
 Although [DocBook](DocBook) has become a widely used standard (maybe even ''the'' de facto standard for marking up technical documentation), there are other systems and markup vocabularies that provide capabilities similar to what [DocBook](DocBook) provides. But there are some special characteristics of [DocBook](DocBook) that have helped to earn it an especially large and loyal user base:
-[different types of content](WhatIsDocBookUsedFor.md)
-[free tools](DocBookPublishingTools.md)
+[different types of content](WhatIsDocBookUsedFor)
+[free tools](DocBookPublishingTools)
 * thoroughly documented (in [DocBookTheDefinitiveGuide](DocBookTheDefinitiveGuide) and in DocBookTutorials in several languages)
 
 
@@ -10,10 +10,10 @@ Although [DocBook](DocBook) has become a widely used standard (maybe even ''the'
 * freely supported by a network of thousands of users, with help always available on the [DocBookAppsMailingList](DocBookAppsMailingList) and DocBookMailingList
 
 
-[truly open standard](DocBookLicense.md)
-[history](DocBookHistory.md)
-[customizable and extensible](DocBookCustomization.md)
-[document-authoring applications](DocBookAuthoringTools.md)
-[easy-to-install-and-maintain packages](DocBookPackages.md)
+[truly open standard](DocBookLicense)
+[history](DocBookHistory)
+[customizable and extensible](DocBookCustomization)
+[document-authoring applications](DocBookAuthoringTools)
+[easy-to-install-and-maintain packages](DocBookPackages)
 * EXTRA! Eric Raymond tells you [Why care about [DocBook](DocBook) at all?](http://www.xml-dev.com:8080/tldp/http://cvsview.tldp.org/index.cgi/*checkout*/LDP/howto/docbook/DocBook-Demystification-HOWTO/DocBook-Demystification-HOWTO.xml#N10037)
 
