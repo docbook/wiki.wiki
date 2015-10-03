@@ -42,7 +42,8 @@ Carefull here, you can make a mess....
 Give this a try first:
 % fink selfupdate-cvs
 You'll need the MacOS Developer packages installed. When it's done, you'll see lots
-more packages available. If some of them are still missing, read this: [--Xian](http://fink.sourceforge.net/faq/usage-fink.php#unstable]]. [[mailto:xian-at-planetout-dot-com)
+more packages available. If some of them are still missing, read this:
+[--Xian](http://fink.sourceforge.net/faq/usage-fink.php#unstable).
 
 ----
 

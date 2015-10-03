@@ -9,7 +9,7 @@ The [DocBook](DocBook) [Saxon](Saxon) Extensions and [DocBook](DocBook) Xalan Ex
 
 The above tasks are either impractical or impossible to implement with standard XSLT 1.0 only.
 
-The extensions are written in Java and they can be used with [Xalan-Java](Saxon]] and [DocBook [Saxon](Saxon) extensions](http://xml.apache.org/xalan-j/). For specific how-to instructions on using them, see the [DocBook Xalan extensions](http://www.sagehill.net/docbookxsl/InstallingAProcessor.html#SaxonExtensions) and [DocBook XSL: The Complete Guide](http://www.sagehill.net/docbookxsl/InstallingAProcessor.html#XalanExtensions) sections in [[http://www.sagehill.net/docbookxsl/).
+The extensions are written in Java and they can be used with [Xalan-Java](Saxon]] and [DocBook [Saxon](Saxon) extensions](http://xml.apache.org/xalan-j/). For specific how-to instructions on using them, see the [DocBook Xalan extensions](http://www.sagehill.net/docbookxsl/InstallingAProcessor.html#SaxonExtensions) and [DocBook XSL: The Complete Guide](http://www.sagehill.net/docbookxsl/InstallingAProcessor.html#XalanExtensions) sections in http://www.sagehill.net/docbookxsl/ .
 
 Basically, to use the extensions, you need to:
 1. determine which extension jar file (in the `extensions` directory in the [DocBookXslStylesheets](DocBookXslStylesheets) distribution) corresponds most closely to the Java XSLT engine you use
