@@ -19,5 +19,5 @@ For example:
 * functional specifications
 * "how to" guides and other procedural documentation
 
-{See also [DocBookDoctypes](DocBookDoctypes.md)}
+{See also [DocBookDoctypes](DocBookDoctypes)}
 

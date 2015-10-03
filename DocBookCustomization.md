@@ -1,6 +1,6 @@
 [DocBook](DocBook) DTD has been carefully designed to be highly customizable and extensible. [DocBookTheDefinitiveGuide](DocBookTheDefinitiveGuide) includes [detailed instructions](http://docbook.org/tdg/en/html/ch05.html) on creating [DocBook](DocBook) DTD customizations. [DocBook](DocBook) DTD customizations basically come in two types:
 * subsets ("reduced" [DocBook](DocBook) variants that include no new elements or attributes)
-* extensions (DocBook variants which add new elements and/or attributes) {See also [DocBookDoctypes](DocBookDoctypes.md)} [DocBook](DocBook) DTD customizations available from other sources include:
+* extensions (DocBook variants which add new elements and/or attributes) {See also [DocBookDoctypes](DocBookDoctypes)} [DocBook](DocBook) DTD customizations available from other sources include:
 * [AlcoveBook](http://www.alcove-labs.org/en/software/alcovebook/), a subset developed by YannDirson
 * [WikiDoctype](WikiDoctype)
 
