@@ -16,5 +16,5 @@ How to build the styleshetfrom sources is explained in [DocBookXslBuild](DocBook
 
 ## XSLT2 Stylesheets ##
 
-Recently, work has begun on the DocBookXsl2Stylesheets, a reimplementation of the current stylesheets using [XSLT 2.0](http://www.w3.org/TR/xslt20/) technologies.
+Recently, work has begun on the [DocBookXsl2Stylesheets](DocBookXsl2Stylesheets), a reimplementation of the current stylesheets using [XSLT 2.0](http://www.w3.org/TR/xslt20/) technologies.
 
