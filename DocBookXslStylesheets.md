@@ -3,9 +3,9 @@ Documentation for the XSL stylesheets is available on the [DocBookXslStylesheetD
 
 The [DocBookXsltPublishingModelDiagram](DocBookXsltPublishingModelDiagram) illustrates the publishing model/tool chain for publishing [DocBook](DocBook) documents using XSLT and related technologies.
 
-The [XSL stylesheet distribution](http://sourceforge.net/project/showfiles.php?group_id=21935) is available at the DocBookOpenRepository. There's now a [tool](http://sourceforge.net/projects/db-xsl-cfg/) to help with XSLT stylesheet configuration.
+The [XSL stylesheet distribution](https://github.com/docbook/xslt10-stylesheets/releases) is available at the DocBookOpenRepository. There's now a [tool](http://sourceforge.net/projects/db-xsl-cfg/) to help with XSLT stylesheet configuration.
 
-You can also browse the current XSL stylesheet [source code](http://docbook.svn.sourceforge.net/viewvc/docbook/trunk/xsl/) at the DocBookOpenRepository.
+You can also browse the current XSL stylesheet [source code](https://github.com/docbook/xslt10-stylesheets) at the DocBookOpenRepository.
 
 The [DocBook](DocBook) XSL stylesheets are free software. See the [DocBookLicense](DocBookLicense) page for details.
 
