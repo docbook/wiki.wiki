@@ -6,7 +6,7 @@ There are lots of pages about [DocBook](DocBook) out there.
 * The [DocBook](DocBook) FAQ, maintained by the ever helpful DavePawson, is at http://www.dpawson.co.uk/docbook/
 * Website, the docbook based website publishing system, is at http://www.dpawson.co.uk/docbook/website/
 * The FreeBSD Documentation Project Primer at http://www.freebsd.org/doc/en_US.ISO8859-1/books/fdp-primer/ contains a section with information about a variety of [DocBook](DocBook) elements, and includes a general SGML guide as well.
-* A collection of [DocBook](DocBook) links can be found at the docbookmarks page: http://www.dulug.duke.edu/~mark/docbookmarks
+* A collection of [DocBook](DocBook) links can be found at the docbookmarks page (quite outdated, archived from 2009.01.04): https://web.archive.org/web/20090104091011/http://linux.duke.edu:80/~mark/docbookmarks/
 * Wikipedia, the free encyclopedia: http://www.wikipedia.org/wiki/DocBook
 * A Korean [DocBook](DocBook) website: http://docbook.kldp.net
 * A German [DocBook](DocBook) website: http://www.goshaky.com/docbook-tutorial/ - only XML
