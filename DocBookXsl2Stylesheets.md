@@ -5,5 +5,5 @@ The [DocBook](DocBook) XSL stylesheets are free software. See the [DocBookLicens
 ## Status September 2011 ##
 See this blog post for a release announcement: http://norman.walsh.name/2011/08/25/docbook-xslt-2
 
-The XSLT 2.0 stylesheets are available at https://github.com/docbook
+The XSLT 2.0 stylesheets are available at https://github.com/docbook/xslt20-stylesheets
 
