@@ -2,6 +2,7 @@ The following XSL customization inserts the headers attribute in HTML table cell
 
 ## Sample [DocBook](DocBook) XML ##
 
+```
 <informaltable tabstyle="content">
 <tgroup cols="4">
 <colspec colwidth="630*" colname="col1" />
@@ -56,9 +57,11 @@ The following XSL customization inserts the headers attribute in HTML table cell
 </tbody>
 </tgroup>
 </informaltable>
+```
 
 ## Customized [DocBook](DocBook) XSL ##
 
+```
 <xsl:template match="d:entry|d:entrytbl" name="entry">
 
 [snip]
@@ -163,9 +166,11 @@ template with its colname in the currentColname param. -->
 </xsl:choose>
 
 </xsl:template>
+```
 
 ## Sample HTML Output ##
 
+```
 <table border="1">
 <colgroup>
 <col width="7%" class="col1" />
@@ -220,4 +225,4 @@ template with its colname in the currentColname param. -->
 </tr>
 </tbody>
 </table>
-
+```
