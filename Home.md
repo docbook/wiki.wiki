@@ -2,8 +2,10 @@ Welcome to the rebooted [DocBook](DocBook) Wiki.
 
 Anyone can edit these pages. Yes, that means you! Unfortunately, in
 order to combat malicious vandalism, you will have to be added as a
-collaborator to this repository. That's easy, just email
-[Norm](NormanWalsh) your github login and he'll add you.
+collaborator to this repository. That's easy, create an issue requesting
+access and one of the admins will add you. Github provides
+[editing instructions](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface/) for
+wiki pages.
 
 Some starting points:
 
