@@ -28,7 +28,7 @@ Information about Content and document management tools is maintained on the [Co
 * [http://refdb.sourceforge.net](http://refdb.sourceforge.net), a reference manager and bibliography tool that works with [DocBook](DocBook) SGML and XML documents
 * [Free XML tools and software](http://www.garshol.priv.no/download/xmltools/), This is a frequently-updated and hopefully complete index of free XML tools.
 * [DocBook Glossary](http://www.inwords.co.za/content/view/104/69/), dbglossary for short, is an open source project, released under terms of the Creative Commons ShareAlike 2.5 license, that aims to develop a Docbook XML glossary database containing definitions of computing nomenclature. The primary application for the source is realized in context of Docbook XML-based publishing systems.
-* [Internationalized Indexing Tools](Internationized-Indexing-Tools) provides a Java-based toolkit for creating back-of-book indexes in any language, including Asian languages such as Chinese, Japanese, and Korean.
+* [Internationalized Indexing Tools](InternationizedIndexingTools) provides a Java-based toolkit for creating back-of-book indexes in any language, including Asian languages such as Chinese, Japanese, and Korean.
 
 ## Packages ##
 
