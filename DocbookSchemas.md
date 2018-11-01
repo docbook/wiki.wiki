@@ -20,15 +20,14 @@ I can also have a {{{poem}}}. I've created a separate file containing the poem s
 element is {{{poem}}}, which is in the same namespace as the other docbook elements, for ease of editing.
 The Schema location is assumed to be /dir/docbook/ so please change it to include the main docbook v5 schema.
 
-{{{
+```xml
 <include href="/dir/docbook/v5/docbook.rng"/>
 <include href="poem.rng"/>
 
 <define name="db.para.blocks" combine='choice'>
 <oneOrMore> <ref name="poem"/> </oneOrMore>
 </define>
-
-}}}
+```
 
 Note that the poem inclusion is outside the include for the two files and the method of combination is {{{choice}}}.
 This means that the processor combines or merges the two grammars, and the new item (the poem) is added as a choice at
@@ -44,7 +43,8 @@ Now, when writing docbook, I can add poetry! Simple.
 
 This example adds two minor inline elements to the main schema.
 The Schema location is assumed to be /dir/docbook/ so please change it to include the main docbook v5 schema.
-{{{
+
+```xml
 <include href="/dir/docbook/v5/docbookxi.rng">
 <define name="db.ubiq.inlines">
 <choice>
@@ -66,7 +66,7 @@ The Schema location is assumed to be /dir/docbook/ so please change it to includ
 <empty/>
 </element>
 </define>
-}}}
+```
 
 Explanation.
 
