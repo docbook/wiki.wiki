@@ -52,7 +52,7 @@ Thoughts?
 ---Craeg Strong
 
 ### Other modularized DTDs ###
-The [DocBook](DocBook) [Publishers](http://wiki.docbook.org/topic/Publishers) schema uses a modular approach to [DocBook](DocBook) v5.0.
+The [DocBook](DocBook) [Publishers](Publishers) schema uses a modular approach to [DocBook](DocBook) v5.0.
 
 I just finished my work at the [Computer and Media Service](http://edoc.hu-berlin.de) of Humboldt University, Berlin. Have a look at the '''Dissertation Markup Language''' ([DiML](http://edoc.hu-berlin.de/diml/)). It's modularized and stored as XML. You select the modules and then create a DTD and a reference as you can see there: http://edoc.hu-berlin.de/diml/ Unfortunately the system to manage the modules is only documented in German.
 

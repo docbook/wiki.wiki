@@ -105,7 +105,7 @@ Projects, organizations, and companies that are using DocBook.
 * [Pupeno](http://pupeno.com/) uses [DocBook](DocBook) whenever it's possible. The lasts [documents](http://pupeno.com/documents) he wrote are in DocBook.
 * [Chris Karakas](http://www.karakas-online.de) uses [DocBook](DocBook) for all documents on his homepage around [his work](http://www.karakas-online.de/myWork/). He also uses [DocBook](DocBook) to create the documentation of his professional IT projects. For all this he uses a procedure that he describes in [Document processing with LyX and SGML](http://www.karakas-online.de/mySGML/).
 * [EduardoMercovich](EduardoMercovich) uses Docbook for any writing that it´s not in a wiki, i.e., general publishing, be it consulting, the web or special electronic editions of books. He is also trying to spread Docbook use in Argentina, so anyone interested is invited to contact him.
-* [Alex Nadolinski](http://wiki.docbook.org/topic/AlexNadolinski) used [DocBook](DocBook) for making book building engine of [SafariU](http://SafariU.com) project and uses it for writing any kind of documentation.
-* [Fred Brown](http://wiki.docbook.org/topic/FredBrown), [Allegro Technical Indexing](http://www.allegrotechindexing.com/), writes indexes for books and technical documentation created in DocBook.
+* [Alex Nadolinski](AlexNadolinski) used [DocBook](DocBook) for making book building engine of [SafariU](http://SafariU.com) project and uses it for writing any kind of documentation.
+* [Fred Brown](FredBrown), [Allegro Technical Indexing](http://www.allegrotechindexing.com/), writes indexes for books and technical documentation created in DocBook.
 * [RichardHamilton](RichardHamilton) uses [DocBook](DocBook) for as many things as possible.
 
