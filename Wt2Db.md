@@ -1,6 +1,6 @@
 [wt2db](http://www.tldp.org/wt2db/) is a component of the [Lampadas Project](http://www.tldp.org/ldpwn/ldpwn-2002-04-30.html) that converts
 Wiki text to DocBook. It can also be used as a standalone application. Follow the
-steps below to check it out from the LDP cvs repository and install it locally.{{{
+steps below to check it out from the LDP cvs repository and install it locally.```xml
 1. Log into the LDP cvs repository anonymously:
 
 cvs -d :pserver:cvs@anoncvs.linuxdoc.org:/cvsroot login
@@ -27,5 +27,5 @@ make
 
 7. Install the files in the appropriate locations:
 
-make install}}}
+make install```
 

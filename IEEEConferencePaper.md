@@ -5,10 +5,11 @@ This customization takes a [DocBook](DocBook) article as input and generates fo 
 
 ## Readme file for IEEE [DocBook](DocBook) Customization ##
 
-{{{
+```
 Date: 09 May 2011
 Version: 1.2
-}}}
+```
+
 This is a customization of the [DocBook](DocBook) XSL Stylesheets that takes a [DocBook](DocBook) article and converts it to a PDF file in IEEE conference proceedings style. It is released under the GNU General Public License (see LICENSE below).
 
 Files included in the zip/gz file:
@@ -50,11 +51,13 @@ The stylesheets are mostly complete, but not widely tested. Here are some known 
 * Should be two lines between Abstract and next paragraph. This works with XEP, but may not be correct with fop.
 
 If you discover problems, feel free to let me know. Or, if you fix a problem, please send me the fix and I'll fold it back in. I can't guarantee that I can fix any problems, but I'll do my best.
-{{{
+
+```
 Richard Hamilton
 dick <at> rlhamilton.net
 9 May 2011
-}}}
+```
+
 ### LICENSE ###
 
 Copyright (C) 2007 Richard L. Hamilton

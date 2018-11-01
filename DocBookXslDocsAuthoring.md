@@ -45,23 +45,25 @@ for values which are required to be strings, e.g. [formats](formats)
 Use `<xsl:param name="glossary.collection"></xsl:param>`
 rather than `<xsl:param name="glossary.collection" select="''"/>`
 
-
-
-
 Use
 
-`<xsl:param name="html.head.legalnotice.link.types">copyright</xsl:param>`
+```xml
+<xsl:param name="html.head.legalnotice.link.types">copyright</xsl:param>
+```
 
-rather
-than
+rather than
 
-`<xsl:param name="html.head.legalnotice.link.types" select='"copyright"'/>`
+```xml
+<xsl:param name="html.head.legalnotice.link.types" select='"copyright"'/>
+```
 
 for default string values which are non l10N
 
 Use
 
-{{{<xsl:param name="xref.label-page.separator"><xsl:text> </xsl:text></xsl:param>}}}
+```xml
+<xsl:param name="xref.label-page.separator"><xsl:text> </xsl:text></xsl:param>
+```
 
 when the text of a parameter may include white space
 
@@ -72,17 +74,21 @@ Use `<xsl:param name="xxx">23</xsl:param>` when the number can be more than 1
 
 Use
 
-{{{<xsl:param name="nominal.image.depth" select="4 * $pixels.per.inch"/>}}}
+```xml
+<xsl:param name="nominal.image.depth" select="4 * $pixels.per.inch"/>
+```
 
 when the param is an xpath expression.
 
 Use
-{{{
+
+```xml
 <src:fragment xml:id="callout.graphics.extension.frag">
 <xsl:param condition="html" name="callout.graphics.extension">.png</xsl:param>
 <xsl:param condition="fo" name="callout.graphics.extension">.svg</xsl:param>
 </src:fragment>
-}}}
+```
+
 when the param is different for fo and html.
 
 
@@ -116,7 +122,7 @@ transformed into a link to the relevant parameter page.
 There is a file `template.xml` which provides a general outline.
 
 
-{{{
+```xml
 <refentry xmlns="http://docbook.org/ns/docbook"
 xmlns:xlink="http://www.w3.org/1999/xlink"
 xmlns:xi="http://www.w3.org/2001/XInclude"
@@ -144,17 +150,17 @@ version="5.0" xml:id="NAME">
 
 </refsection>
 </refentry>
-
-}}}
+```
 
 For example
 
-{{{<refsynopsisdiv>
+```xml
+<refsynopsisdiv>
 <src:fragment xml:id="dry-run">
 <xsl:param name="dry-run" select="0"/>
 </src:fragment>
 </refsynopsisdiv>
-}}}
+```
 
 The `xml:id` on `src:fragment` should match the filename, without the
 extension. Parameter names are descriptive, positive and period seperated.

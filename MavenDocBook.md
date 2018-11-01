@@ -2,7 +2,8 @@
 
 # Description #
 The namespaced stylesheets (used for docbook 5) can be used with:
-{{{
+
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xml</artifactId>
@@ -10,11 +11,11 @@ The namespaced stylesheets (used for docbook 5) can be used with:
 <type>zip</type>
 <classifier>resources</classifier>
 </dependency>
-}}}
+```
 
 This artifact contains most of the content of the regular docbook release you can download except that the root directory is '''docbook/''' for ease of version migration. Here is the content of docbook/ of this artifact:
 
-{{{
+```
 <DIR> dtd
 <DIR> rng
 <DIR> sch
@@ -25,12 +26,12 @@ This artifact contains most of the content of the regular docbook release you ca
 430 docbook.nvdl
 1 182 README
 4 VERSION
-}}}
+```
 
 # Common usage #
 A common usage of these artifacts is extracting it in a temporary directory and using it for XML validation, this can be done as the following:
 
-{{{
+```xml
 <!--
 First we need to extract the xml schemas somewhere
 -->
@@ -55,11 +56,11 @@ First we need to extract the xml schemas somewhere
 </execution>
 </executions>
 </plugin>
-}}}
+```
 
 Then use xml plugin to validate against the docbook schema, this can be done as the following:
 
-{{{
+```xml
 <plugin>
 <groupId>org.codehaus.mojo</groupId>
 <artifactId>xml-maven-plugin</artifactId>
@@ -83,7 +84,7 @@ Then use xml plugin to validate against the docbook schema, this can be done as 
 </validationSets>
 </configuration>
 </plugin>
-}}}
+```
 
 A complete example can be find in the svn at [http://docbook.svn.sourceforge.net/viewvc/docbook/trunk/maven/docbook-sample/](http://docbook.svn.sourceforge.net/viewvc/docbook/trunk/maven/docbook-sample/)
 

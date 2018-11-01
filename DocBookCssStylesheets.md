@@ -16,11 +16,13 @@ CSS can be used directly on the XML Docbook. (See: [Associating Style Sheets wit
 You just have to add a PI :
 
 ----
+```xml
 <!DOCTYPE book ... >
 
 <?xml-stylesheet href="../docbook.xml.css" type="text/css"?>
 
 <book ... >
+```
 
 Modern browsers such as Netscape 7 and Microsoft Internet Explorer 6 are capable of rendering
 XML content directly using a CSS style sheet. In other words it is not necessary to first
@@ -41,11 +43,11 @@ appear to be available on the XMLmind website independently. You have to downloa
 On a Microsoft Windows computer the following scriptlet should reformat the `XMLmind` css file to be an
 all-in-one CSS file (as opposed to using CSS includes)
 
-{{{
+```dos
 rem ** Substitute the full path to your XMLmind installation directory below
 cd \Program Files\XMLmind_XML_Editor\config\docbook\css
 type ..\..\sdocbook\css\sdocbook.incl docbook.incl ..\..\sdocbook\css\print.incl > docbook-complete.css
-}}}
+```
 
 
 ----

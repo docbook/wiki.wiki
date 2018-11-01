@@ -2,7 +2,8 @@
 
 # Description #
 The namespaced stylesheets (used for docbook 5) can be used with:
-{{{
+
+```xml
 <dependencies>
 <dependency>
 <groupId>net.sf.docbook</groupId>
@@ -12,10 +13,11 @@ The namespaced stylesheets (used for docbook 5) can be used with:
 <classifier>ns-resources</classifier>
 </dependency>
 </dependencies>
-}}}
+```
 
 The non namespaced stylesheets can be used with:
-{{{
+
+```xml
 <dependencies>
 <dependency>
 <groupId>net.sf.docbook</groupId>
@@ -25,11 +27,11 @@ The non namespaced stylesheets can be used with:
 <classifier>resources</classifier>
 </dependency>
 </dependencies>
-}}}
+```
 
 Both artifacts contain most of the content of the regular docbook releases you can download except that the root directory is '''docbook/''' for ease of version migration. Here is the content of docbook/ of this artifact:
 
-{{{
+```
 <DIR> common
 <DIR> eclipse
 <DIR> epub
@@ -69,12 +71,12 @@ Both artifacts contain most of the content of the regular docbook releases you c
 481 195 RELEASE-NOTES.xml
 679 TODO
 4 510 VERSION
-}}}
+```
 
 # Common usage #
 A common usage of these artifacts is extracting them in a temporary directory, this can be done as the following:
 
-{{{
+```xml
 <plugin>
 <groupId>org.apache.maven.plugins</groupId>
 <artifactId>maven-dependency-plugin</artifactId>
@@ -96,11 +98,11 @@ A common usage of these artifacts is extracting them in a temporary directory, t
 </execution>
 </executions>
 </plugin>
-}}}
+```
 
 And use an xslt engine plugin, this can be done as the following:
 
-{{{
+```xml
 <plugin>
 <groupId>org.codehaus.mojo</groupId>
 <artifactId>xml-maven-plugin</artifactId>
@@ -152,7 +154,7 @@ And use an xslt engine plugin, this can be done as the following:
 </dependency>
 </dependencies>
 </plugin>
-}}}
+```
 
 A complete example can be find in the svn at [http://docbook.svn.sourceforge.net/viewvc/docbook/trunk/maven/docbook-sample/](http://docbook.svn.sourceforge.net/viewvc/docbook/trunk/maven/docbook-sample/)
 

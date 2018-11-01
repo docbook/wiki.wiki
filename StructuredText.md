@@ -59,12 +59,12 @@ Is interpreted as '<a name="12">[12]</a> "Effective Techniques" ...'. Together w
 
 
 * A paragraph that has blocks of text enclosed in '||' is treated as a table. The text blocks correspond to table cells and table rows are denoted by newlines. By default the cells are center aligned. A cell can span more than one column by preceding a block of text with an equivalent number of cell separators '||'. Newlines and '|' cannot be a part of the cell text. For example:
-{{{
+```xml
 |||| **Ingredients** ||
 || *Name* || *Amount* ||
 ||Spam||10||
 ||Eggs||3||
-}}}
+```
 
 renders like this:
 |||| **Ingredients** ||

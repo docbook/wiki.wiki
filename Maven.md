@@ -7,7 +7,7 @@ The Docbook framework is now also published under Maven repositories thus allowi
 
 [MavenDocBookXSL](MavenDocBookXSL) Stylesheets (namespaced):
 
-{{{
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xsl</artifactId>
@@ -15,10 +15,10 @@ The Docbook framework is now also published under Maven repositories thus allowi
 <type>zip</type>
 <classifier>ns-resources</classifier>
 </dependency>
-}}}
+```
 [MavenDocBookXSL](MavenDocBookXSL) Stylesheets:
 
-{{{
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xsl</artifactId>
@@ -26,28 +26,28 @@ The Docbook framework is now also published under Maven repositories thus allowi
 <type>zip</type>
 <classifier>resources</classifier>
 </dependency>
-}}}
+```
 [MavenDocBookSaxon](MavenDocBookSaxon) extension:
 
-{{{
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xsl-saxon</artifactId>
 <version>1.0.0</version>
 </dependency>
-}}}
+```
 [MavenDocBookXalan](MavenDocBookXalan) extension:
 
-{{{
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xsl-xalan</artifactId>
 <version>1.0.0</version>
 </dependency>
-}}}
+```
 [MavenDocBook](MavenDocBook) Schemas:
 
-{{{
+```xml
 <dependency>
 <groupId>net.sf.docbook</groupId>
 <artifactId>docbook-xml</artifactId>
@@ -55,7 +55,7 @@ The Docbook framework is now also published under Maven repositories thus allowi
 <type>zip</type>
 <classifier>resources</classifier>
 </dependency>
-}}}
+```
 # Where is the artifact repository? #
 Even if we are synchronized with the maven central repository (which means that you have nothing to configure in your pom.xml) you may wonder where is our repository. It is hosted on the sourceforge project at http://docbook.sourceforge.net/maven/repository/
 

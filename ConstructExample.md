@@ -3,7 +3,7 @@ This page demonstrates how construction XML on-the-fly looks now, and demonstrat
 
 Currently, it's pretty messy:
 
-{{{
+```xml
 <p:add-attribute name="aa" attribute-name="schemaLocation" match="/*">
 <p:input port="source">
 <p:inline>
@@ -15,10 +15,10 @@ Currently, it's pretty messy:
 
 <p:next-step>
 …
-}}}
+```
 I want it to look like this:
 
-{{{
+```xml
 <p:next-step>
 <p:input port="source">
 <p:inline>
@@ -26,7 +26,7 @@ I want it to look like this:
 </p:inline>
 </p:input>
 …
-}}}
+```
 Currently, even more problems arise when constructing fragments with dynamic element character content (`p:string-replace` etc.)
 
 If anybody else would also like something like the second example, please add your name below to show that this is a widespread feature request!

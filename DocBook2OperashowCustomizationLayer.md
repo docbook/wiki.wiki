@@ -8,7 +8,7 @@
 
 ## Stylesheet ##
 
-{{{
+```xml
 <?xml version="1.0" encoding="US-ASCII"?>
 
 <!-- This [DocBook](DocBook) customization layer allows you to produce -->
@@ -149,5 +149,5 @@ right: 1em;"/>
 
 </xsl:stylesheet>
 
-}}}
+```
 
