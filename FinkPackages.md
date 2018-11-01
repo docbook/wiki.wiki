@@ -33,7 +33,7 @@ Many months later...... (and running 10.2.1), I figured out that by editing your
 created a new top level dir for jaguar stuff at /jaguar-sw/.....) and modifing the "Trees:" line
 one can enable the "unstable" apps. My fink.conf file "trees" line says:
 
-{{{Trees: unstable/main local/main stable/main stable/crypto local/bootstrap}}}
+`Trees: unstable/main local/main stable/main stable/crypto local/bootstrap`
 
 Carefull here, you can make a mess....
 [-Dale](mailto://dale@ldeo.columbia.edu)

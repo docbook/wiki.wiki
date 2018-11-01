@@ -15,9 +15,9 @@ Adding features to the relax NG schema, to create a variant on docbook.
 
 ### A block level addition ###
 
-This example adds a block level entity to those of docbook at a similar level to a {{{para}}} element. I.e. Anywhere I can have a {{{para}}}
-I can also have a {{{poem}}}. I've created a separate file containing the poem schema (everything except the start element). The top level
-element is {{{poem}}}, which is in the same namespace as the other docbook elements, for ease of editing.
+This example adds a block level entity to those of docbook at a similar level to a `para` element. I.e. Anywhere I can have a `para`
+I can also have a `poem`. I've created a separate file containing the poem schema (everything except the start element). The top level
+element is `poem`, which is in the same namespace as the other docbook elements, for ease of editing.
 The Schema location is assumed to be /dir/docbook/ so please change it to include the main docbook v5 schema.
 
 ```xml
@@ -29,7 +29,7 @@ The Schema location is assumed to be /dir/docbook/ so please change it to includ
 </define>
 ```
 
-Note that the poem inclusion is outside the include for the two files and the method of combination is {{{choice}}}.
+Note that the poem inclusion is outside the include for the two files and the method of combination is `choice`.
 This means that the processor combines or merges the two grammars, and the new item (the poem) is added as a choice at
 the named point.
 
@@ -74,12 +74,12 @@ Initially the main stylesheet is imported using the include statement.
 Next, a definition is created, which updates the matching one in the
 docbook schema. Note that it is within the include. This means that this definition is used '''instead''' of the
 original one (in the main schema). If I want to merge the definitions in some way, then the extra definition
-should be placed outside the {{{include}}} for the main schema.
+should be placed outside the `include` for the main schema.
 
-In the example, the addition is that of two elements. {{{db.ubiq.inlines}}} is
+In the example, the addition is that of two elements. `db.ubiq.inlines` is
 copied from the main schema and modified here.
 
-The {{{combine="choice"}}} attribute specifies how the pattern will be
+The `combine="choice"` attribute specifies how the pattern will be
 folded back into the main schema. This gives a choice.
 
 Finally, outside the include statement, the new elements are defined.

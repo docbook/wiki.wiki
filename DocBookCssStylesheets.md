@@ -54,7 +54,7 @@ Another [DocBook](DocBook) XML CSS: [MozBook](http://my.core.com/9A/2F/dhorton/d
 
 ----
 
-I created some [CSS stylesheets for Docbook](http://www.badgers-in-foil.co.uk/projects/docbook-css/) a while back. They need a lot more work, but include an experiment using Mozilla's XBL binding stuff that makes {{{<ulink>}}} 'work'. It's always interesting to see them crash the latest version of Mozilla.
+I created some [CSS stylesheets for Docbook](http://www.badgers-in-foil.co.uk/projects/docbook-css/) a while back. They need a lot more work, but include an experiment using Mozilla's XBL binding stuff that makes `<ulink>` 'work'. It's always interesting to see them crash the latest version of Mozilla.
 
 ----
 

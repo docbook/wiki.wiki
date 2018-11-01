@@ -8,8 +8,7 @@ For some of the more esoteric parameters, link to the appropriate page
 in TDG as a way of explaining them.
 
 We need somewhere to indicate that the indicated value is the default,
-e.g. {{{<xsl:param name="make.single.year.ranges"
-select="0"></xsl:param>}}} indicates that zero is the default. If this
+e.g. `<xsl:param name="make.single.year.ranges" select="0"></xsl:param>` indicates that zero is the default. If this
 was available as an opening page, then we could remove all of the
 default statements.
 
@@ -36,27 +35,27 @@ General form of documentation follows the lines of ''Set to non-zero to do X''
 Don't state what the default is (zero or non zero), just mention
 the output effect of the default value if not obvious.
 
-Use {{{<xsl:param name="xxx" select="0"/>}}}
+Use `<xsl:param name="xxx" select="0"/>`
 when the parameter value is two valued (boolean).
 
 
-Use {{{<xsl:param name="footnote.number.format">1</xsl:param>}}}
+Use `<xsl:param name="footnote.number.format">1</xsl:param>`
 for values which are required to be strings, e.g. [formats](formats)
 
-Use {{{<xsl:param name="glossary.collection"></xsl:param>}}}
-rather than {{{<xsl:param name="glossary.collection" select="''"/>}}}
+Use `<xsl:param name="glossary.collection"></xsl:param>`
+rather than `<xsl:param name="glossary.collection" select="''"/>`
 
 
 
 
 Use
 
-{{{<xsl:param name="html.head.legalnotice.link.types">copyright</xsl:param>}}}
+`<xsl:param name="html.head.legalnotice.link.types">copyright</xsl:param>`
 
 rather
 than
 
-{{{<xsl:param name="html.head.legalnotice.link.types" select='"copyright"'/>}}}
+`<xsl:param name="html.head.legalnotice.link.types" select='"copyright"'/>`
 
 for default string values which are non l10N
 
@@ -68,7 +67,7 @@ when the text of a parameter may include white space
 
 
 
-Use {{{<xsl:param name="xxx">23</xsl:param>}}} when the number can be more than 1
+Use `<xsl:param name="xxx">23</xsl:param>` when the number can be more than 1
 
 
 Use
@@ -91,30 +90,30 @@ when the param is different for fo and html.
 ## Linking ##
 
 All docbook elements are hotlinked to the appropriate tdg page by the
-XSLT processing. The name must be recognised as a docbook element and marked with {{{<tag>}}}
+XSLT processing. The name must be recognised as a docbook element and marked with `<tag>`
 
 All params that Bob has documented are hotlinked to the pages on
 Bobs book site. All other params are linked to one another, though no
-self-references. Again this is done by recognising the param names marked up with {{{<parameter>}}}
+self-references. Again this is done by recognising the param names marked up with `<parameter>`
 
 Use TOC, not camel case ToC.
 
 Use HTML head, meta, etc. I.e. only HTML should be upper cased. Other
 elements and attributes from html should be lower case. These may be
-marked with {{{<tag>}}} but processing will not link them.
+marked with `<tag>` but processing will not link them.
 
 
 ## Markup. Use and abuse. ##
 
-{{{<tag/>}}}, where the content is a docbook local-name() element, is
+`<tag/>`, where the content is a docbook local-name() element, is
 transformed into a link to tdg.
 
-{{{<parameter />}}} where the content is a stylesheet parameter name, is
+`<parameter />` where the content is a stylesheet parameter name, is
 transformed into a link to the relevant parameter page.
 
 
 ## xml markup: ##
-There is a file {{{template.xml}}} which provides a general outline.
+There is a file `template.xml` which provides a general outline.
 
 
 {{{
@@ -157,10 +156,10 @@ For example
 </refsynopsisdiv>
 }}}
 
-The {{{xml:id}}} on {{{src:fragment}}} should match the filename, without the
+The `xml:id` on `src:fragment` should match the filename, without the
 extension. Parameter names are descriptive, positive and period seperated.
 
-E.g. {{{show.revisionflag.xml}}} if non-zero, will show the revision flag.
+E.g. `show.revisionflag.xml` if non-zero, will show the revision flag.
 
 
 
@@ -595,7 +594,7 @@ table.cell.border.style
 
 [Issue: Is this one from list
 
-{{{ hidden dotted dashed solid double groove ridge inset outset inherit}}}
+` hidden dotted dashed solid double groove ridge inset outset inherit`
 
 ? Or some other CSS style of border decoration?]
 
