@@ -8,11 +8,11 @@ properly. I'm able to use [DocBook](DocBook) XML on Slack''''''Ware 8 and Debian
 I have edited the widely used script "db2hmtl" (a jade wrapper) to do XML and to work right on both Slack''''''Ware and Debian.
 I haven't finished with it yet, when I do I will check it into Zoo''''''Lib's CVS (http://zoolib.sourceforge.net).
 
-I'm using [DocBook](DocBook) for two projects - writing The''''''Zoo''''''Lib''''''Cookbook, an introductory programmer's tutorial for the Zoo''''''Lib
+I'm using [DocBook](DocBook) for two projects - writing The'''`Zoo``Lib`'''Cookbook, an introductory programmer's tutorial for the Zoo''''''Lib
 cross-platform application framework, and for writing articles at my website
 Byte''''''Swap.net - http://www.byteswap.net/
 
-The''''''Zoo''''''Lib''''''Cookbook is available as an early draft at http://www.goingware.com/zoolib/cookbook/ The XML source
+The'''`Zoo``Lib`'''Cookbook is available as an early draft at http://www.goingware.com/zoolib/cookbook/ The XML source
 is in Zoo''''''Lib's CVS at Source''''''Forge.
 
 Byte''''''Swap.net is meant as an educational resource to teach programmers about portable and cross-platform
@@ -24,5 +24,5 @@ I play piano (http://www.geometricvisions.com/music/) and grind telescope mirror
 
 I have a B.A. in Physics from U.C. Santa Cruz. I also attended Cal''''''Tech for a couple years.
 
-I'm married to a woman named Bonita Hatcher. We live in Mid''''''Coast''''''Maine in the U.S.A.
+I'm married to a woman named Bonita Hatcher. We live in Mid'''`Coast`'''Maine in the U.S.A.
 

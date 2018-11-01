@@ -1,7 +1,7 @@
 This is a "working page" for the [DocBook](DocBook) [SubCommittee](SubCommittee) for Publishers.
 
 This table reflects the minimal set of elements that we recommend for Core [DocBook](DocBook) and the modules they are contained within. Table 2 contains any elements that have been recommended for separate domain-specific modules.
-||'''Element Name''' ||'''Definition''' ||'''Group''' ||'''Module''' ||'''Description''' ||
+||'''Element Name''' ||`Definition` ||`Group` ||`Module` ||`Description` ||
 ||abbrev ||db.abbrev ||db.publishing.inlines ||pool.rnc ||An abbreviation, especially one followed by a period ||
 ||abstract ||db.abstract ||db.info.elements ||pool.rnc ||A summary ||
 ||acknowledgements ||db.acknowledgements ||db.components ||hier.rnc ||Acknowledgements of a book or other component ||
@@ -232,7 +232,7 @@ This table reflects the minimal set of elements that we recommend for Core [DocB
 
 
 <span id='table2'></span> Table 2. Following is a list of elements to be available in separate modules:
-||'''Element Name''' ||'''Definition''' ||'''Group''' ||'''Module''' ||'''Description''' ||
+||'''Element Name''' ||`Definition` ||`Group` ||`Module` ||`Description` ||
 ||accel ||db.accel ||db.keyboard.inlines ||keyboard.rnc ||A graphical user interface (GUI) keyboard shortcut ||
 ||annotation ||db.annotation ||db.ubiq.inlines ||annotations.rnc ||An annotation ||
 ||application ||db.application ||db.product.inlines ||product.rnc ||The name of a software program ||

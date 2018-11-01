@@ -72,7 +72,7 @@ Explanation.
 
 Initially the main stylesheet is imported using the include statement.
 Next, a definition is created, which updates the matching one in the
-docbook schema. Note that it is within the include. This means that this definition is used '''instead''' of the
+docbook schema. Note that it is within the include. This means that this definition is used `instead` of the
 original one (in the main schema). If I want to merge the definitions in some way, then the extra definition
 should be placed outside the `include` for the main schema.
 

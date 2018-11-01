@@ -1,7 +1,7 @@
 ## Extension Support by Implementation ##
 
 {{{#!wiki center
-||<tablestyle="margin: auto">'''Item'''||'''Calumet (v1.0.11+)'''||'''Calabash'''||'''existXProc'''||'''xprocxq'''||
+||<tablestyle="margin: auto">`Item`||'''Calumet (v1.0.11+)'''||`Calabash`||`existXProc`||`xprocxq`||
 ||`pos:info` || ✓ || ||✗ || ||
 ||`pos:cwd` || ✓ || ||✗ || ||
 ||`pos:env` || ✓ || ||✗ || ||

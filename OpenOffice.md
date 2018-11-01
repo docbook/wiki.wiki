@@ -7,7 +7,7 @@ However, it appears that the filters only support [a limited set of [DocBook](Do
 
 The OO User Guide has a section on [Getting Started With [DocBook](DocBook) on OpenOffice](http://xml.openoffice.org/xmerge/docbook/UserGuide.html) that shows how it can be done.
 
-Update: Since I wrote the above I had a chance to work with [DocBook](DocBook) support in OpenOffice, and I was disappointed, and I don't think it is promising enough to use in my particular production environment. The cardinal sin OpenOffice committed was '''dropping''' some of my [DocBook](DocBook) markup, and converting my '''section''' tags to '''sect1''', '''sect2''', etc.
+Update: Since I wrote the above I had a chance to work with [DocBook](DocBook) support in OpenOffice, and I was disappointed, and I don't think it is promising enough to use in my particular production environment. The cardinal sin OpenOffice committed was `dropping` some of my [DocBook](DocBook) markup, and converting my `section` tags to `sect1`, `sect2`, etc.
 
 OpenOffice's [DocBook](DocBook) support is a start, however, and I applaud those who are continuing to move the project forward!
 

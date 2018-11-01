@@ -14,7 +14,7 @@ This is a customization of the [DocBook](DocBook) XSL Stylesheets that takes a [
 
 Files included in the zip/gz file:
 
-|| '''File''' || '''Description''' ||
+|| `File` || `Description` ||
 || README || this file ||
 || LICENSE || A copy of the GPL 3 license ||
 || fo.xsl || The customization ||

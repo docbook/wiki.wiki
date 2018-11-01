@@ -1,4 +1,4 @@
-'''Note''': The specification of the [XPointer xpointer() scheme](http://www.w3.org/TR/xptr-xpointer/) has never been finished. It has stalled at "Working Draft" status, and there are very few implementations. In fact, the examples below that use `xpointer="xpointer(...)"` only work with xmllint and [xsltproc](xsltproc) (which are based on the libxml2 and libxslt libraries). There are probably no other parsers/processors that support the xpointer() scheme.
+`Note`: The specification of the [XPointer xpointer() scheme](http://www.w3.org/TR/xptr-xpointer/) has never been finished. It has stalled at "Working Draft" status, and there are very few implementations. In fact, the examples below that use `xpointer="xpointer(...)"` only work with xmllint and [xsltproc](xsltproc) (which are based on the libxml2 and libxslt libraries). There are probably no other parsers/processors that support the xpointer() scheme.
 
 ## Including an entire file of [DocBook](DocBook) content ##
 This is the simple use of `<xi:include>`. All contents of the file are included.

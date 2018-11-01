@@ -31,7 +31,7 @@ and duration.
 ## Expectations ##
 
 What do we expect in terms of experience from attendees? Could be anything from zero XML experience through
-to some XML, XSLT, DTD | rng experience? If that is the spectrum then I'd propose that '''some''' experience
+to some XML, XSLT, DTD | rng experience? If that is the spectrum then I'd propose that `some` experience
 is required of XML, XSLT, Schemas. Without that a basic XML course would be appropriate.
 
 

@@ -16,6 +16,6 @@ In addition to the utilities listed below, several [DocBookAuthoringTools](DocBo
 * [DocBook Authoring and Publishing Suite (DAPS)](https://github.com/openSUSE/daps), an aasy-to-use Toolchain used by SUSE. It consists of Makefiles and various scripts to convert [DocBook](DocBook) XML sources into PDF, HTML or Manpages. Available for Linux only.
 * [>e-novative> [DocBook](DocBook) Environment](http://www.e-novative.info/software/ede.php), a free Windows environment based on ready-to-use commandline scripts (with simple installer)
 
-Note that the front-end convenience tools the '''docbook-utils''' and '''sgml2x''' packages provide (the various '''docbook2*''' and '''docbook-2-*''' utilities such as '''docbook2html''') are, like the older db2* utilities, (mostly) just scripts that act as "wrappers" around Openjade. So if you run into problems using the '''docbook2*''' or '''docbook-2-*''' or '''db2*''' wrapper
+Note that the front-end convenience tools the `docbook-utils` and `sgml2x` packages provide (the various `docbook2*` and `docbook-2-*` utilities such as `docbook2html`) are, like the older db2* utilities, (mostly) just scripts that act as "wrappers" around Openjade. So if you run into problems using the `docbook2*` or `docbook-2-*` or `db2*` wrapper
 scripts, you may want to consult the Openjade documentation and use Openjade directly instead.
 

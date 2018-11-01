@@ -34,7 +34,7 @@ You may also want to get one more of the following packages, which provide more 
 * [docbook-utils-pdf](http://rpmfind.net/linux/rpm2html/search.php?query=docbook-utils-pdf)
 * [sgml-tools](http://rpmfind.net/linux/rpm2html/search.php?query=sgml-tools&submit=Search+...&system=&arch=)
 
-The '''xmlto''' package provides a front-end for using XSLT processors:
+The `xmlto` package provides a front-end for using XSLT processors:
 
 * [xmlto](http://rpmfind.net/linux/rpm2html/search.php?query=xmlto)
 

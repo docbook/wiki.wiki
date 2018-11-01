@@ -1,6 +1,6 @@
 The [docbook](mailto:docbook@lists.oasis-open.org) mailing list is for discussions
-related to '''authoring''' or '''markup'''; that is, about '''creating''' [DocBook](DocBook) source documents, as opposed to a tool-specific question or a question about using the stylesheets to publish HTML/PDF output (which is what the [DocBookAppsMailingList](DocBookAppsMailingList) is for). It's probably safe to say that
-more discussions take place on the [DocBookAppsMailingList](DocBookAppsMailingList) than on the '''docbook''' list, because
+related to `authoring` or `markup`; that is, about `creating` [DocBook](DocBook) source documents, as opposed to a tool-specific question or a question about using the stylesheets to publish HTML/PDF output (which is what the [DocBookAppsMailingList](DocBookAppsMailingList) is for). It's probably safe to say that
+more discussions take place on the [DocBookAppsMailingList](DocBookAppsMailingList) than on the `docbook` list, because
 there tend to be a lot more publishing/tools questions and discussions related to [DocBook](DocBook)
 than there are authoring/markup questions.
 
@@ -13,7 +13,7 @@ Archives for the list are available at the following locations:
 * [http://markmail.org/browse/org.oasis-open.lists.docbook](http://markmail.org/browse/org.oasis-open.lists.docbook) (Searchable)
 * A single [custom Google search engine](http://www.google.com/coop/cse?cx=002411183662849495023%3Au9t3kuz1gwm) for both the docbook-apps and docbook lists, which is also available as a [Firefox search plugin](http://www.thingbag.net/docbook/)
 
-To subscribe to the '''docbook''' list, send a message to:
+To subscribe to the `docbook` list, send a message to:
 
 [docbook-subscribe@lists.oasis-open.org](mailto:docbook-subscribe@lists.oasis-open.org)
 

@@ -207,7 +207,7 @@ Inappropriately named? This is about enumeration? Suggest
 Automatic numbering. Customize the enumeration style for various
 elements.
 
-'''HTML'''
+`HTML`
 Parameters which control the html output.
 
 '''XSLT Processing'''
@@ -224,7 +224,7 @@ Customisation for refentry pages.
 '''Tables.'''
 Table customization
 
-'''QAndASet'''
+`QAndASet`
 Customization for Question and Answer sets.
 
 '''Linking.'''
@@ -237,14 +237,14 @@ Customize the way cross references are presented.
 '''Lists.'''
 List customization
 
-'''Bibliography'''
+`Bibliography`
 Bibliography customization.
 
 
-'''Glossary'''
+`Glossary`
 Glossary customization
 
-'''Miscellaneous'''
+`Miscellaneous`
 Miscellaneous customizations, ...
 
 
