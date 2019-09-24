@@ -13,5 +13,5 @@ Simplified [DocBook](DocBook) is an attempt to make a small subset of [DocBook](
 * The set of elements and attributes should be the smallest practical subset
 * The subset must work in online browsers and must be small enough to download more-or-less painlessly
 
-The latest version of Simplified [DocBook](DocBook) is available from the [Simplified [DocBook](DocBook) page](http://www.oasis-open.org/docbook/xml/simple/index.shtml) at the [official [DocBook](DocBook) site](http://www.oasis-open.org/docbook/) at OASIS.
+The latest version of Simplified [DocBook](DocBook) is available from the [Simplified [DocBook](DocBook) page](http://www.oasis-open.org/docbook/specs/cs-docbook-simple-1.1.html) at the [official [DocBook](DocBook) site](http://www.oasis-open.org/docbook/) at OASIS.
 
