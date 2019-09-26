@@ -6,16 +6,15 @@ Also check WhoUsesDocBook.
 ## Repositories ##
 
 * [http://tldp.org/](http://tldp.org/)
-* [repository](http://cvsview.tldp.org/index.cgi/LDP/howto/docbook/)
-* [sample](http://cvsview.tldp.org/index.cgi/*checkout*/LDP/howto/docbook/Caudium-HOWTO/Caudium-HOWTO.xml?rev=1.1&content-type=text/plain)
-* [http://www.apple.com/](http://www.apple.com/)
-* [repository](http://www.opensource.apple.com/projects/documentation/)
-* [sample](http://www.opensource.apple.com/projects/documentation/howto/xml/Screen_Res_Darwin_x86.xml)
+* [repository](https://github.com/tLDP/LDP/tree/master/LDP/howto/docbook)
+* [sample](https://github.com/tLDP/LDP/blob/master/LDP/howto/docbook/CDServer-HOWTO.xml)
+* [repository](https://web.archive.org/web/20090430152616/http://www.opensource.apple.com/projects/documentation/)
+* sample (404, not found in archive.org, left here for archival reason) - http://www.opensource.apple.com/projects/documentation/howto/xml/Screen_Res_Darwin_x86.xml
 
 ## Books, Articles ##
 
-* [DocBook: The Definitive Guide](http://docbook.org/tdg/en/)
-* [sources: SVN web interface](http://svn.sourceforge.net/viewvc/docbook/trunk/defguide/en/)
+* [DocBook: The Definitive Guide](https://tdg.docbook.org/)
+* [sources: GitHub repo](https://github.com/docbook/defguide/tree/master/en/defguide)
 * [sources: tarball](http://ftp.debian.org/debian/pool/main/d/docbook-defguide/)
-* [sample](http://svn.sourceforge.net/viewvc/docbook/trunk/defguide/en/ch03.xml?revision=1322&view=markup)
+* [sample](https://github.com/docbook/defguide/blob/master/en/defguide/ch03.xml)
 
