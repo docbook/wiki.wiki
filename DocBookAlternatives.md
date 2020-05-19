@@ -1,2 +1,2 @@
-Please [google](http://www.google.com/search?q=docbook%20alternatives) for these :)
+Please [search the web](https://duckduckgo.com/?q=docbook+alternatives) for these :)
 
