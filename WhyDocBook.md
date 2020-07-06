@@ -15,5 +15,5 @@ free tools
 [customizable and extensible](DocBookCustomization)
 [document-authoring applications](DocBookAuthoringTools)
 [easy-to-install-and-maintain packages](DocBookPackages)
-* EXTRA! Eric Raymond tells you [Why care about [DocBook](DocBook) at all?](http://www.xml-dev.com:8080/tldp/http://cvsview.tldp.org/index.cgi/*checkout*/LDP/howto/docbook/DocBook-Demystification-HOWTO/DocBook-Demystification-HOWTO.xml#N10037)
+* EXTRA! Eric Raymond tells you [Why care about [DocBook](DocBook) at all?](https://tldp.org/HOWTO/DocBook-Demystification-HOWTO/x57.html)
 
