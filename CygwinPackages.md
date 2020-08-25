@@ -22,11 +22,11 @@ To get a working [DocBook](DocBook) XML/SGML authoring enviroment set up, at a m
 need to install the following packages:
 
 * docbook-xml
-* docbook-sgml
-* sgml-base
+* docbook-sgml (probably needed only for SGML)
+* sgml-base (probably needed only for SGML)
 * xml-base
 * xml-char-ent
-* openjade (includes onsgmls, for validating documents)
+* openjade (includes onsgmls, for validating documents; probably needed only for SGML)
 
 '''Note:''' ''You will probably also want to install Emacs and the PSGML editing mode for Emacs. These
 are not packaged for Cygwin, but Markus Hoenicka has written a
@@ -40,6 +40,12 @@ For publishing [DocBook](DocBook) XML documents using XSLT, you'll also need to 
 * docbook-xsl
 * libxml2
 * libxslt
+
+E.g: you can run this command on the command line (tested on [AppVeyor-CI](https://en.wikipedia.org/wiki/AppVeyor)):
+
+```
+C:\cygwin64\setup-x86_64.exe -qgnNdO -l C:\cygwin64\var\cache\setup -R c:\cygwin64 -s http://cygwin.mirror.constant.com -P docbook-xml -P docbook-xsl -P libxml2 -P libxslt
+```
 
 For publishing [DocBook](DocBook) SGML or XML documents using DSSSL, you'll also need to install the following:
 
