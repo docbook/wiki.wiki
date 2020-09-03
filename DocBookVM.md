@@ -14,4 +14,3 @@ The VM user name is "vuser" and the password is "Vuser!" (you should change the 
 Comments and suggestions are welcome.
 
 Send comments to tom.browder@gmail.com.
-

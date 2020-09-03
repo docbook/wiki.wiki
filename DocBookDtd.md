@@ -1,4 +1,4 @@
-The [DocBook](DocBook) DTD is maintained by the DocBookTechnicalCommittee.
+The [DocBook](DocBook) DTD is maintained by the [DocBookTechnicalCommittee](DocBookTechnicalCommittee).
 You can download both the latest
 [DocBook XML DTD](http://www.oasis-open.org/docbook/xml/) and
 [DocBook SGML DTD](http://www.oasis-open.org/docbook/sgml/)

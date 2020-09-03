@@ -9,5 +9,5 @@ You can use DocBookPublishingTools to generate a variety of output [formats](for
 * Te''''''X and La''''''TeX
 * Te''''''Xinfo
 * RTF
-* OpenOffice.
+* [OpenOffice](OpenOffice).
 

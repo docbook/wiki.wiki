@@ -4,7 +4,7 @@ Information on editing applications and other authoring tools is maintained on t
 
 ## Publishing tools ##
 
-Information on XSLT and DSSSL tools and other publishing tools for transforming [DocBook](DocBook) to other [formats](formats) is maintained on the DocBookPublishingTools page.
+Information on XSLT and DSSSL tools and other publishing tools for transforming [DocBook](DocBook) to other [formats](formats) is maintained on the [DocBookPublishingTools](DocBookPublishingTools) page.
 
 ## Convenience tools ##
 
