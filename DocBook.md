@@ -19,7 +19,7 @@ content. Using free tools along with the
 [DocBookStylesheets](DocBookStylesheets) from the
 [DocBookProject](DocBookProject) and related resources, you can
 transform, format, and publish your content as HTML pages and PDF
-files, and in many other DocBookOutputFormats, including Microsoft
+files, and in many other [DocBookOutputFormats](DocBookOutputFormats), including Microsoft
 HTMLHelp, UNIX man pages, JavaHelp, TeX, TeXinfo, and RTF. (Free tools
 are also available to do "up conversion" of other [formats](formats)
 such as man pages, HTML, Javadoc, plain text, Texinfo, and
