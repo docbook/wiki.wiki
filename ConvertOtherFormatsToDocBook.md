@@ -17,7 +17,7 @@ converts Texinfo; see the [Texi2Db](Texi2Db) page at this site for more info
 * [Tex4ht](http://www.cse.ohio-state.edu/~gurari/TeX4ht/) can transform LaTeX documents to DocBook. The command for this is [dblatex](http://www.cse.ohio-state.edu/~gurari/TeX4ht/mn3.html#QQ1-3-11).
 * [ooo2sdbk](http://www.chez.com/ebellot/ooo2sdbk/), converts Open''''''Office Writer documents to [SimplifiedDocbook](SimplifiedDocbook) (site in French)
 * [SO-to-DocBook](http://www.cbbrowne.com/downloads/SO-to-DocBook.tgz) converts Star''''''Office/Open''''''Office.org Writer documents to DocBook; written in Common Lisp
-* [MajiX](http://sourceforge.net/projects/majix), converts Microsoft Word documents to SimplifiedDocbook. Version 2.0 released 2004-10-29
+* [MajiX](http://sourceforge.net/projects/majix), converts Microsoft Word documents to [SimplifiedDocbook](SimplifiedDocbook). Version 2.0 released 2004-10-29
 * [Logictran R2Net](http://www.logictran.com/products/r2net.html), converts RTF files to DocBook, XHTML, and OEB format (commercial)
 * [upCast](http://www.infinity-loop.de/en/prod_dlSingle.html) converts Microsoft Word documents to XML. It comes with a filter (an xslt stylesheet) that outputs the document as a [DocBook](DocBook) article. upCast is commercial but they do offer a free version for non-commercial use. The free non-commercial license is somewhat hidden on their website. Go to the [Licenses page](http://www.infinity-loop.de/buy/upcast/otherlicenses.html) and scroll down to the "Private Licences" heading.
 * [Wordplay](http://www.docsoft.com/w2xmlv2.htm) is a Word-to-XML converter. Comes with an XSLT stylesheet to easily export Docbook-compliant XML from Word (commercial).

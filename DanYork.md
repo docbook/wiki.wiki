@@ -1,6 +1,6 @@
 While currently I work as a Product Line Manager for MitelNetworks, I was previously responsible for documentation and training when our group was a separate company named "e-smith, inc.". As such, I created a publishing system based entirely on [DocBook](DocBook) XML which is still used by a member of our Customer Documentation department.
 
-I have also created a tutorial that is linked on the DocBookTutorials page and was given at OLS last year. The full URL to that presentation is at:
+I have also created a tutorial that is linked on the [DocBookTutorials](DocBookTutorials) page and was given at OLS last year. The full URL to that presentation is at:
 
 * http://www.lodestar2.com/people/dyork/talks/2002/ols/docbook-tutorial/
 
