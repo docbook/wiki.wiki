@@ -13,14 +13,14 @@ Some starting points:
   about [DocBook](DocBook)
 * [DocBookDiscussion](DocBookDiscussion): mailing list and IRC
   information
-* DocBookTutorials: how to get started with
+* [DocBookTutorials](DocBookTutorials): how to get started with
   [DocBook](DocBook) (in several languages,
   including Czech, Spanish,
   Portuguese, French, Korean,
   German and Russian)
 * [DocBookDocumentation](DocBookDocumentation): docs useful for
   experienced users and novices alike
-* DocBookBooks: books that cover
+* [DocBookBooks](DocBookBooks): books that cover
   [DocBook](DocBook)
 * [DocBookHelp](DocBookHelp): how to find answers to your
   [DocBook](DocBook) questions

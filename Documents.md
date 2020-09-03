@@ -1,7 +1,7 @@
 # [DocBook](DocBook) Documents #
 
 XML and SGML sources for books, articles, etc.
-Also check WhoUsesDocBook.
+Also check [WhoUsesDocBook](WhoUsesDocBook).
 
 ## Repositories ##
 
