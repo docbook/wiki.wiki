@@ -8,7 +8,7 @@ Si tienes alguna duda o problema sobre Docbook y quieres saber por dónde empeza
 
 ## Recursos en inglés ##
 * [Cinco pasos para encontrar respuestas a los problemas con Docbook](https://sourceforge.net/docman/display_doc.php?docid=10430&group_id=21935). Buen punto de inicio.
-* El siguente paso puede ser participar en algún foro DocBookDiscussion.
-* Usa el [aviso de bugs ](https://sourceforge.net/tracker/?atid=373747&group_id=21935&func=browse) para enviar al equipo de desarrollo de [DocBookOpenRepository](DocBookOpenRepository) un posible bug en las DocBookStylesheets.
-* Usa la [propuesta de mejoras](https://sourceforge.net/tracker/?atid=373750&group_id=21935&func=browse) para porponer una mejora a las [DocBookStylesheets](DocBookStylesheets) o a otro DocBookOpenRepository.
+* El siguente paso puede ser participar en algún foro [DocBookDiscussion](DocBookDiscussion).
+* Usa el [aviso de bugs ](https://sourceforge.net/tracker/?atid=373747&group_id=21935&func=browse) para enviar al equipo de desarrollo de [DocBookOpenRepository](DocBookOpenRepository) un posible bug en las [DocBookStylesheets](DocBookStylesheets).
+* Usa la [propuesta de mejoras](https://sourceforge.net/tracker/?atid=373750&group_id=21935&func=browse) para porponer una mejora a las [DocBookStylesheets](DocBookStylesheets) o a otro [DocBookOpenRepository](DocBookOpenRepository).
 
