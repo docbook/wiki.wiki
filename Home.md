@@ -60,7 +60,7 @@ Some starting points:
   [DocBook](DocBook) might develop in the future
 * [DocBookAlternatives](DocBookAlternatives): other open source
   solutions
-* DocBookNews: places to get up-to-date news about
+* [DocBookNews](DocBookNews): places to get up-to-date news about
   [DocBook](DocBook)
 * [DocBookArticlesAndPresentations](DocBookArticlesAndPresentations):
   not necessarily tutorials or intros.

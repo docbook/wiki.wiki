@@ -2,7 +2,7 @@
 
 [DocBookXslStylesheets](DocBookXslStylesheets) define [a huge set of parameters](http://docbook.sourceforge.net/release/xsl/current/doc/) which can be used to tailor output of transformation.
 
-In order to support development of user-friendly front-ends for setting parameters parameter definitions are augmented by additional metadata. You can find definition of each parameter in a separate file in params subdirectory of DocBookXslStyleheets.
+In order to support development of user-friendly front-ends for setting parameters parameter definitions are augmented by additional metadata. You can find definition of each parameter in a separate file in params subdirectory of [DocBookXslStyleheets](DocBookXslStyleheets).
 
 Additional metadata are stored inside `refmiscinfo` element.
 
