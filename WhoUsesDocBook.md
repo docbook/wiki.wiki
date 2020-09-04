@@ -4,7 +4,7 @@ own), please provide some brief details here.
 
 ### Groups ###
 
-Projects, organizations, and companies that are using DocBook.
+Projects, organizations, and companies that are using [DocBook](DocBook).
 
 * The [Onspeed Mobile](http://www.onspeedmobile.com/en_gb/home/) web site is generated from [DocBook](DocBook) Website source.
 * [inxire](http://www.inxire.com) uses [DocBook](DocBook) as the internal document format for their [inxire iO](http://www.inxire.com/io30_public/browse/Webseiten/Produkte/inxire%20iO) enterprise content-management system.

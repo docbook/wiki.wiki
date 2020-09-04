@@ -1,4 +1,4 @@
-Some specific examples of content that companies, organizations, projects, and people have created using DocBook:
+Some specific examples of content that companies, organizations, projects, and people have created using [DocBook](DocBook):
 
 * help systems
 * Web sites
@@ -18,4 +18,3 @@ Some specific examples of content that companies, organizations, projects, and p
 
 For more information about companies, organizations, and projects that are using DocBook, see the [WhoUsesDocBook](WhoUsesDocBook) page. Most of the document types listed above are supported in the [DocBookDtd](DocBookDtd) itself. Others are supported
 throughout optional off-the-shelf customizations of the [DocBookDtd](DocBookDtd) -- see the [DocBookDoctypes](DocBookDoctypes) page for more information.
-
