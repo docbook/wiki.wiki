@@ -1,16 +1,16 @@
-Hi, my name is MichaelCrawford. I am a software consultant, my company is Going''''''Ware Inc.
+Hi, my name is [MichaelCrawford](MichaelCrawford). I am a software consultant, my company is GoingWare Inc.
 
-I've struggled for a long time to learn how to use DocBook, but I think I've finally got the hang of it.
+I've struggled for a long time to learn how to use [DocBook](DocBook), but I think I've finally got the hang of it.
 
 The problem for me wasn't learning the markup, but getting the tools needed to publish my documents to work
-properly. I'm able to use [DocBook](DocBook) XML on Slack''''''Ware 8 and Debian Woody Linux.
+properly. I'm able to use [DocBook](DocBook) XML on Slackware 8 and Debian Woody Linux.
 
-I have edited the widely used script "db2hmtl" (a jade wrapper) to do XML and to work right on both Slack''''''Ware and Debian.
-I haven't finished with it yet, when I do I will check it into Zoo''''''Lib's CVS (http://zoolib.sourceforge.net).
+I have edited the widely used script "db2hmtl" (a jade wrapper) to do XML and to work right on both Slackware and Debian.
+I haven't finished with it yet, when I do I will check it into ZooLib's CVS (http://zoolib.sourceforge.net).
 
-I'm using [DocBook](DocBook) for two projects - writing The'''`Zoo``Lib`'''Cookbook, an introductory programmer's tutorial for the Zoo''''''Lib
+I'm using [DocBook](DocBook) for two projects - writing The ZooLib Cookbook, an introductory programmer's tutorial for the ZooLib
 cross-platform application framework, and for writing articles at my website
-Byte''''''Swap.net - http://www.byteswap.net/
+ByteSwap.net - http://www.byteswap.net/
 
 The'''`Zoo``Lib`'''Cookbook is available as an early draft at http://www.goingware.com/zoolib/cookbook/ The XML source
 is in Zoo''''''Lib's CVS at Source''''''Forge.
@@ -22,7 +22,6 @@ Software - Getting Started" at http://www.byteswap.net/mikesnotes/2002/getting-s
 I play piano (http://www.geometricvisions.com/music/) and grind telescope mirrors
 (http://www.geometricvisions.com/atm/)
 
-I have a B.A. in Physics from U.C. Santa Cruz. I also attended Cal''''''Tech for a couple years.
+I have a B.A. in Physics from U.C. Santa Cruz. I also attended CalTech for a couple years.
 
 I'm married to a woman named Bonita Hatcher. We live in Mid'''`Coast`'''Maine in the U.S.A.
-

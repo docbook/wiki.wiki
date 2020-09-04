@@ -1,2 +1,2 @@
-The NewPageTest. It works !
+The [NewPageTest](NewPageTest). It works !
 

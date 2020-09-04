@@ -1,7 +1,7 @@
 # OpenOffice and [DocBook](DocBook) #
 
 
-OpenOffice has [a page on [DocBook](DocBook) filters](http://xml.openoffice.org/xmerge/docbook/index.html) that allow import and export of DocBook. The page appears to discuss a proof-of-concept to explore the idea of using OpenOffice to do WYSIWIG editing of [DocBook](DocBook) documents.
+OpenOffice has [a page on DocBook filters](http://xml.openoffice.org/xmerge/docbook/index.html) that allow import and export of DocBook. The page appears to discuss a proof-of-concept to explore the idea of using OpenOffice to do WYSIWIG editing of [DocBook](DocBook) documents.
 
 However, it appears that the filters only support [a limited set of [DocBook](DocBook) tags](http://xml.openoffice.org/xmerge/docbook/DocBookTags.html).
 

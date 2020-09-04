@@ -1,2 +1,2 @@
-The former name of FreeNode, a project of PeerDirectedProjectsCenter.
+The former name of [FreeNode](FreeNode), a project of [PeerDirectedProjectsCenter](PeerDirectedProjectsCenter).
 
