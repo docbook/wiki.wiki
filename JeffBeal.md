@@ -4,9 +4,9 @@ Here are a few projects that I worked on during my time at ANSYS. Perhaps at som
 have time and inclination to do something else:
 
 * Html2DocBook: An XSL stylesheet for transforming XHTML to [DocBook](DocBook)
-* PageNumberPrefixes: A Customization layer for creating FO documents where page numbers are "prefixed" by the chapter number (e.g. 'see page 6--3')
-* CustomizationLayerTemplate: A template for creating Wiki pages describing customization layers
-* [Quick Reference Card](http://www.dpawson.co.uk/docbook/docbookref.pdf): A PDF file containing a list of [DocBook](DocBook) elements, arranged by category. (DavePawson arranged the elements; I made a few minor modifications.) Jeff's copy replaced by the one on the docbook faq. I have the source XML if needed. (DP)
+* [PageNumberPrefixes](PageNumberPrefixes): A Customization layer for creating FO documents where page numbers are "prefixed" by the chapter number (e.g. 'see page 6--3')
+* [CustomizationLayerTemplate](CustomizationLayerTemplate): A template for creating Wiki pages describing customization layers
+* [Quick Reference Card](http://www.dpawson.co.uk/docbook/docbookref.pdf): A PDF file containing a list of [DocBook](DocBook) elements, arranged by category. ([DavePawson](DavePawson) arranged the elements; I made a few minor modifications.) Jeff's copy replaced by the one on the docbook faq. I have the source XML if needed. (DP)
 * I also had a working transformation to convert '<mediaobjectco/>' into HTML image maps.
 I don't have the source code for that anymore, but I might try to recreate and improve on it
 at some point.
