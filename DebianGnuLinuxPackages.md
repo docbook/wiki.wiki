@@ -1,4 +1,4 @@
-{{http://gnuart.onshore.com/images/debian/logos/open/openHorColor.png}}
+![Debian Logo](http://gnuart.onshore.com/images/debian/logos/open/openHorColor.png)
 
 # Base packages #
 
