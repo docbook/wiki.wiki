@@ -1,4 +1,4 @@
-{{http://www.logopoeia.com/images/cygwin.jpg}}
+![Cygwin's Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cygwin_logo.svg/240px-Cygwin_logo.svg.png)
 
 To work with [DocBook](DocBook) on Microsoft Windows, it's highly recommended that you first install
 the [Cygwin](http://cygwin.com) environment, which enables you to use many standard UNIX

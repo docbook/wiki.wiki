@@ -1,4 +1,4 @@
-{{http://fink.sourceforge.net/img/title2-1.gif}}
+![Fink Logo - "Unix software for your Mac"](http://fink.sourceforge.net/img/title2-1.gif)
 
 You should be able to get a working [DocBook](DocBook) authoring and publishing environment set
 up on your [Fink](http://fink.sourceforge.net) system just by installing:
