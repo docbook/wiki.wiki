@@ -9,7 +9,7 @@ Projects, organizations, and companies that are using [DocBook](DocBook).
 * The [Onspeed Mobile](http://www.onspeedmobile.com/en_gb/home/) web site is generated from [DocBook](DocBook) Website source.
 * [inxire](http://www.inxire.com) uses [DocBook](DocBook) as the internal document format for their [inxire iO](http://www.inxire.com/io30_public/browse/Webseiten/Produkte/inxire%20iO) enterprise content-management system.
 * [Cray Inc.](http://www.cray.com) authors man pages in [DocBook](DocBook) XML
-* [NeoDoc](http://www.neodoc.biz) proposes a broad range of services for XML data coding and documentation based on DocBook. They also maintain the [Borges CMS](http://sourceforge.net/projects/borges-dms/)
+* [Calenco](https://www.calenco.com) is a Web based CCMS based on DocBook: Authoring, PDF layout studio, workflow, translation, multi-format publication, etc.
 * [FreeBSD](http://www.FreeBSD.org/) documentation ([FAQ](http://www.freebsd.org/doc/en_US.ISO8859-1/books/faq/), [Handbook](http://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/), etc) is written in [DocBook](DocBook)
 * [GNOME](http://developer.gnome.org/doc/) documentation is written in [DocBook](DocBook)
 * [KDE](http://www.kde.org/) user documentation is written in [DocBook](DocBook)
