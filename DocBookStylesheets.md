@@ -14,5 +14,5 @@ Those are stylesheets for transforming [DocBook](DocBook) into some other format
 * OASIS OpenDocument ([docbook2odf](http://open.comsultia.com/docbook2odf/))
 * ...
 
-The are also [DocBookCssStylesheets](DocBookCssStylesheets), which are mainly useful for controlling direct rendering of [DocBook](DocBook) XML documents in Web browsers and in certain WYSIWYG XML editors.
+There are also [DocBookCssStylesheets](DocBookCssStylesheets), which are mainly useful for controlling direct rendering of [DocBook](DocBook) XML documents in Web browsers and in certain WYSIWYG XML editors.
 
